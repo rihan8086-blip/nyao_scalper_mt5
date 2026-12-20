@@ -1,5 +1,5 @@
 // +------------------------------------------------------------------+
-// | Nyao Scalper v54.0                                               |
+// | Rihan Gold Scalp v54.0                                               |
 // | Indicator-Based Signal Strength EA with Comprehensive Features   |
 // | © Copyright Nyao Scalper by Elriz Wiraswara                      |
 // +------------------------------------------------------------------+
